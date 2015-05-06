@@ -7,6 +7,11 @@ The controller is the middle man. It interacts with the model and send info from
 The view/interface gives the output of the code in a user friendly manner.
 In this project we are using php as a main programming language for the creation of the web service
 
+The Controller,
+In the Controller we are using the Rest Architecture.
+ the rest is an architectural style that specifies constraints, such as the uniform interface, that if applied to a web service induce desirable properties, such as performance, scalability, and modifiability, that enable services to work best on the Web.
+
+
 ***
 
 Part 2: The integration of others api to website
